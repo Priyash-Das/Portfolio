@@ -15,7 +15,6 @@
   position: absolute;
   transform-style: preserve-3d;
   will-change: transform;
-  /* Name, duration and delay are set per piece in glassBackground.js. */
   animation: infinite linear;
 }
 
