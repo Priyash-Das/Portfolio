@@ -67,7 +67,7 @@ export function initPageSwarm({
   let swarm = null;
   try {
     swarm = createSwarm({
-      count: smallViewport.matches ? 10 : window.innerWidth < 1000 ? 11 : 16,
+      count: smallViewport.matches ? 3 : window.innerWidth < 1000 ? 11 : 16,
     });
   } catch (error) {
     console.error("Cursor swarm unavailable.", error);
