@@ -104,7 +104,6 @@ body.about-page {
   transform: translateY(0);
 }
 
-/* Waiting for the swarm to draw its box; see blockReveal.js. */
 .build-wait {
   opacity: 0;
 }
@@ -139,7 +138,6 @@ body.about-page {
   animation: underlinePulse 2s ease-in-out infinite;
 }
 
-/* The same underline built from sliding pieces; see underlinePulse.js. */
 .content-section h3.has-pulse::after {
   content: none;
 }
