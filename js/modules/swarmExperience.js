@@ -81,7 +81,7 @@ export function initSwarm({ buildMs = 3600, replaySweepMs = 1800 } = {}) {
   let swarm = null;
   try {
     swarm = createSwarm({
-      count: smallViewport.matches ? 7 : window.innerWidth < 1000 ? 11 : 16,
+      count: smallViewport.matches ? 10 : window.innerWidth < 1000 ? 11 : 16,
     });
   } catch (error) {
     console.error("Cursor swarm unavailable.", error);
